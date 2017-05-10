@@ -42,10 +42,10 @@
 **BIMServer Developers**
 * [Plugins in 1.5](Plugins---new-style)
 * [Plugin Development](Plugin-Development)
-  * [Serializer Plugin](Serializer Plugin)
+  * [Serializer Plugin](Serializer-Plugin)
     * [XSLT Serializer](XSLT-Serializer)
     * [BIMsurfer Serializers](BIMsurfer-Serializers)
-  * [Deserializer Plugin](Deserializer Plugin)
+  * [Deserializer Plugin](Deserializer-Plugin)
   * [Model Compare Plugin](Model-Compare-Plugin)
   * [Model Merge Plugin](Model-Merge-Plugin)
   * [Query Engine Plugin](Query-Engine-Plugin)
